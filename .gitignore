@@ -1,0 +1,7 @@
+# Meson build directories
+builddir/
+build/
+
+# Generated files
+bin/
+target/
