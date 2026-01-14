@@ -1,0 +1,9 @@
+[package]
+name = "zpack"
+version = "0.1.0"
+edition = "2021"
+authors = ["unlord / xylem"]
+description = "ZPACK - A post-linker binary compression tool for sizecoding and retro programming"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
